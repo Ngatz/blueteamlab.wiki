@@ -126,8 +126,9 @@ After insert verification code wait your Kibana completing setup
 
 
 # C. pfSense
-pfSense is opensource firewall. We can use pfSense to mirroring our traffic to NIDS. We need to download pfSense Community ISO from [pfSense Website](https://www.pfsense.org/download/). 
-<img width="549" alt="image" src="https://github.com/Ngatz/blueteamlab/assets/40788870/9d7aa4b5-f1b1-4ca2-943e-99ba765bed61">
+pfSense is opensource firewall. We can use pfSense to mirroring our traffic to NIDS. We need to download pfSense Community ISO from [pfSense Website](https://www.pfsense.org/download/).
+ 
+![image](https://github.com/Ngatz/blueteamlab/assets/40788870/9d7aa4b5-f1b1-4ca2-943e-99ba765bed61)
 
 After your pfSense has been downloaded, you can create new VM using pfSense ISO.
 
