@@ -1,7 +1,7 @@
 
 I'm using ubuntu server version 22.04.3 for my virtual blue team lab. Ubuntu server iso can download on ubuntu website [Ubuntu-22.04.3 ISO](https://releases.ubuntu.com/22.04.3/ubuntu-22.04.3-live-server-amd64.iso?_ga=2.239733574.476180944.1692669030-447777987.1692669030)
 
-# Elasticsearch
+# A. Elasticsearch
 You can refer [elasticsearch installation documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/install-elasticsearch.html), but in this documentation I will explain how i install elasticsearch in my Blue Team Lab.
 
 ## 1. Import Elasticsearch PGP Key
@@ -54,7 +54,7 @@ You can check using your browser and go to url **https://YOUR_IP:ELASTICSEARCH_P
 
 ![image](https://github.com/Ngatz/blueteamlab/assets/40788870/1e90b02d-1b4c-4434-96ba-2a064a0b5c8f)
 
-# Kibana
+# B. Kibana
 You can refer [kibana installation documentation](https://www.elastic.co/guide/en/kibana/current/install.html) to install kibana at your server, but in this documentation I will explain how i install kibana in my Blue Team Lab.
 
 ## 1. Install Kibana
@@ -124,5 +124,11 @@ After insert verification code wait your Kibana completing setup
 ![image](https://github.com/Ngatz/blueteamlab/assets/40788870/24793ce2-ee60-429e-9039-cc51239ab548)
 ![image](https://github.com/Ngatz/blueteamlab/assets/40788870/dff14cf0-6313-4ece-b4dd-44b573d14bcd)
 
+
+# C. pfSense
+pfSense is opensource firewall. We can use pfSense to mirroring our traffic to NIDS. We need to download pfSense Community ISO from [pfSense Website](https://www.pfsense.org/download/). 
+<img width="549" alt="image" src="https://github.com/Ngatz/blueteamlab/assets/40788870/9d7aa4b5-f1b1-4ca2-943e-99ba765bed61">
+
+After your pfSense has been downloaded, you can create new VM using pfSense ISO.
 
 
