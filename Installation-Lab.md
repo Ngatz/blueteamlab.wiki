@@ -12,19 +12,20 @@ wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo gpg --dearm
 ```
 
 2. Install apt-transport-https Package
-
-`sudo apt-get install apt-transport-https`
-
+```bash
+sudo apt-get install apt-transport-https
+```
 
 3. Save elastic repository in our server
 I'm using elastic 8.x version
-
-`echo "deb [signed-by=/usr/share/keyrings/elasticsearch-keyring.gpg] https://artifacts.elastic.co/packages/8.x/apt stable main" | sudo tee /etc/apt/sources.list.d/elastic-8.x.list`
-
+```bash
+echo "deb [signed-by=/usr/share/keyrings/elasticsearch-keyring.gpg] https://artifacts.elastic.co/packages/8.x/apt stable main" | sudo tee /etc/apt/sources.list.d/elastic-8.x.list
+```
 
 4. Update and install Elasticsearch Debian Package
-
-`sudo apt-get update && sudo apt-get install elasticsearch`
+```bash
+sudo apt-get update && sudo apt-get install elasticsearch
+```
 
 after you install Elasticsearch your terminal will show message of elasticsearch password and token, you can save it first and can change the password later.
 
