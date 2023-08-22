@@ -98,5 +98,14 @@ sudo systemctl start kibana.service
 sudo systemctl stop kibana.service
 ```
 
-If your Kibana sucessfuly running, you can access your Kibana dashboard by url http://YOUR_IP:KIBANA_PORT. Before your Kibana can access, you need to insert enrollment token Kibana that has been generated.
+If your Kibana sucessfuly running, you can access your Kibana dashboard by url **http://YOUR_IP:KIBANA_PORT**. Before your Kibana can access, you need to insert enrollment token Kibana that has been generated.
 ![image](https://github.com/Ngatz/blueteamlab/assets/40788870/e82d97e3-aba8-4013-ba30-ac8a8e33a4ec)
+
+After that, you need to insert verification code. You can know your verification code by using this command.
+```bash
+service kibana status
+```
+
+![image](https://github.com/Ngatz/blueteamlab/assets/40788870/64886748-4b4f-4b5c-a9e7-f852737d2f43)
+![image](https://github.com/Ngatz/blueteamlab/assets/40788870/a5688072-9043-4ba8-b923-ed75dabc6e63)
+
