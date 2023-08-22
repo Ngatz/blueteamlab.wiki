@@ -122,3 +122,7 @@ service kibana status
 
 After insert verification code wait your Kibana completing setup
 ![image](https://github.com/Ngatz/blueteamlab/assets/40788870/24793ce2-ee60-429e-9039-cc51239ab548)
+![image](https://github.com/Ngatz/blueteamlab/assets/40788870/dff14cf0-6313-4ece-b4dd-44b573d14bcd)
+
+
+
