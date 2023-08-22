@@ -7,9 +7,9 @@ You can refer [elasticsearch installation documentation](https://www.elastic.co/
 
 1. Import Elasticsearch PGP Key
 We need to import Elasticsearch PGP first before installation.
-
-`wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo gpg --dearmor -o /usr/share/keyrings/elasticsearch-keyring.gpg`
-
+```bash
+wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo gpg --dearmor -o /usr/share/keyrings/elasticsearch-keyring.gpg
+```
 
 2. Install apt-transport-https Package
 
