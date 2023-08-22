@@ -84,7 +84,18 @@ cd /usr/share/elasticsearch/bin
 Copy your enrollment token kibana, token will be show in terminal after execute command
 ![image](https://github.com/Ngatz/blueteamlab/assets/40788870/fbb3de61-a50c-4309-9a1c-370e8e41a8a7)
 
-## 3. Start Kibana Services
+## 3. XPackSecurity Kibana
+You need to input Kibana encryption key for XPack by using this command **(input 32 character)**
+
+```bash
+/usr/share/kibana/bin/kibana-keystore add xpack.encryptedSavedObjects.encryptionKey
+```
+
+insert **xpack.encryptedSavedObjects.encryptionKey : ${xpack.encryptedSavedObjects.encryptionKey}** into Kibana configuration file
+
+![image](https://github.com/Ngatz/blueteamlab/assets/40788870/e13dbdeb-0a45-475b-88f0-1e94162f42cf)
+
+## 4. Start Kibana Services
 
 To run your Kibana automaticaly run when the server boot up you can run with systemd.
 ```bash
