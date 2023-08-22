@@ -109,3 +109,5 @@ service kibana status
 ![image](https://github.com/Ngatz/blueteamlab/assets/40788870/64886748-4b4f-4b5c-a9e7-f852737d2f43)
 ![image](https://github.com/Ngatz/blueteamlab/assets/40788870/a5688072-9043-4ba8-b923-ed75dabc6e63)
 
+After insert verification code wait your Kibana completing setup
+![image](https://github.com/Ngatz/blueteamlab/assets/40788870/24793ce2-ee60-429e-9039-cc51239ab548)
