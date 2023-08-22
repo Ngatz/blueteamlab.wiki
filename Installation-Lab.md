@@ -36,3 +36,20 @@ nano /etc/elasticsearch/elasticsearch.yml
 ```
 ![image](https://github.com/Ngatz/blueteamlab/assets/40788870/b8dccdda-2d9d-4472-88da-ce4df8861c00)
 
+Elastic default configuration will use Server IP and port 9200. To run your elasticsearch automaticaly run when the server boot up you can run with systemd.
+
+```bash
+sudo /bin/systemctl daemon-reload
+sudo /bin/systemctl enable elasticsearch.service
+```
+
+After that, you can run and stop your elasticsearch using systemd.
+
+```bash
+sudo systemctl start elasticsearch.service
+sudo systemctl stop elasticsearch.service
+```
+
+You can check using your browser and go to url https://YOUR_IP:ELASTICSEARCH_PORT. If your installation sucessfull you can see the message like that.
+![image](https://github.com/Ngatz/blueteamlab/assets/40788870/1e90b02d-1b4c-4434-96ba-2a064a0b5c8f)
+
