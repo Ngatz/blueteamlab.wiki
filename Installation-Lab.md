@@ -51,5 +51,6 @@ sudo systemctl stop elasticsearch.service
 ```
 
 You can check using your browser and go to url https://YOUR_IP:ELASTICSEARCH_PORT. If your installation sucessfull you can see the message like that.
+
 ![image](https://github.com/Ngatz/blueteamlab/assets/40788870/1e90b02d-1b4c-4434-96ba-2a064a0b5c8f)
 
