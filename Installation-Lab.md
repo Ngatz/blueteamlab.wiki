@@ -7,24 +7,24 @@ You can refer [elasticsearch installation documentation](https://www.elastic.co/
 
 1. Import Elasticsearch PGP Key
 We need to import Elasticsearch PGP first before installation.
-'''bash
+```bash
 wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo gpg --dearmor -o /usr/share/keyrings/elasticsearch-keyring.gpg
-'''
+```
 
 2. Install apt-transport-https Package
-'''bash
+```bash
 sudo apt-get install apt-transport-https
-'''
+```
 
 3. Save elastic repository in our server
 I'm using elastic 8.x version
-'''bash
+```bash
 echo "deb [signed-by=/usr/share/keyrings/elasticsearch-keyring.gpg] https://artifacts.elastic.co/packages/8.x/apt stable main" | sudo tee /etc/apt/sources.list.d/elastic-8.x.list
-'''
+```
 
 4. Update and install Elasticsearch Debian Package
-'''bash
+```bash
 sudo apt-get update && sudo apt-get install elasticsearch
-'''
+```
 after you install Elasticsearch your terminal will show message of elasticsearch password and token, you can save it first and can change the password later.
 
