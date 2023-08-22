@@ -59,8 +59,44 @@ You can refer [kibana installation documentation](https://www.elastic.co/guide/e
 
 ## 1. Install Kibana
 You can install Kibana using this command
+
 ```bash
 sudo apt-get install kibana
 ```
 
+You need to change Kibana IP and Port if in Kibana configuration file. Untagging and change port and IP in server.port and server.host. I'm using IP 0.0.0.0 for Kibana so Kibana can access from Host.
 
+```bash
+nano /etc/kibana/kibana.yml
+```
+![image](https://github.com/Ngatz/blueteamlab/assets/40788870/2a2aab41-f699-4dbf-87a1-a4ccb2b912bc)
+
+
+
+## 2. Generate Enrollment Token Kibana
+Before we run Kibana service, we need to generate enrollement token for Kibana using elasticsearch command
+
+```bash
+cd /usr/share/elasticsearch/bin
+./elasticsearch-create-enrollment-token -s kibana
+```
+
+Copy your enrollment token kibana, token will be show in terminal after execute command
+![image](https://github.com/Ngatz/blueteamlab/assets/40788870/fbb3de61-a50c-4309-9a1c-370e8e41a8a7)
+
+## 3. Start Kibana Services
+
+To run your Kibana automaticaly run when the server boot up you can run with systemd.
+```bash
+sudo /bin/systemctl daemon-reload
+sudo /bin/systemctl enable kibana.service
+```
+
+After that, you can start and stop your Kibana using this command
+```bash
+sudo systemctl start kibana.service
+sudo systemctl stop kibana.service
+```
+
+If your Kibana sucessfuly running, you can access your Kibana dashboard by url http://YOUR_IP:KIBANA_PORT. Before your Kibana can access, you need to insert enrollment token Kibana that has been generated.
+![image](https://github.com/Ngatz/blueteamlab/assets/40788870/e82d97e3-aba8-4013-ba30-ac8a8e33a4ec)
