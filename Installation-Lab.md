@@ -54,3 +54,13 @@ You can check using your browser and go to url **https://YOUR_IP:ELASTICSEARCH_P
 
 ![image](https://github.com/Ngatz/blueteamlab/assets/40788870/1e90b02d-1b4c-4434-96ba-2a064a0b5c8f)
 
+# Kibana
+You can refer [kibana installation documentation](https://www.elastic.co/guide/en/kibana/current/install.html) to install kibana at your server, but in this documentation I will explain how i install kibana in my Blue Team Lab.
+
+## 1. Install Kibana
+You can install Kibana using this command
+```bash
+sudo apt-get install kibana
+```
+
+
