@@ -27,5 +27,7 @@ echo "deb [signed-by=/usr/share/keyrings/elasticsearch-keyring.gpg] https://arti
 sudo apt-get update && sudo apt-get install elasticsearch
 ```
 
-after you install Elasticsearch your terminal will show message of elasticsearch password and token, you can save it first and can change the password later.
+after you install Elasticsearch your terminal will show message of security auto configuration that contain elasticsearch password, you can save it first and can change the password later.
+
+![image](https://github.com/Ngatz/blueteamlab/assets/40788870/0f0ba4c1-30bf-49bf-a6f0-4f1c18d2f135)
 
