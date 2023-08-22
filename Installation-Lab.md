@@ -130,6 +130,7 @@ pfSense is opensource firewall. We can use pfSense to mirroring our traffic to N
  
 ![image](https://github.com/Ngatz/blueteamlab/assets/40788870/9d7aa4b5-f1b1-4ca2-943e-99ba765bed61)
 
-After your pfSense has been downloaded, you can create new VM using pfSense ISO.
+After your pfSense was downloaded, you can create new VM using pfSense ISO.
+
 
 
