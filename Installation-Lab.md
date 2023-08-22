@@ -3,4 +3,28 @@
 I'm using ubuntu server version 22.04.3 for my virtual blue team lab. Ubuntu server iso can download on ubuntu website [Ubuntu-22.04.3 ISO](https://releases.ubuntu.com/22.04.3/ubuntu-22.04.3-live-server-amd64.iso?_ga=2.239733574.476180944.1692669030-447777987.1692669030)
 
 ## Elasticsearch
+You can refer [elasticsearch installation documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/install-elasticsearch.html), but in this documentation I will explain how i install elasticsearch in my Blue Team Lab.
+
+1. Import Elasticsearch PGP Key
+We need to import Elasticsearch PGP first before installation.
+'''bash
+wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo gpg --dearmor -o /usr/share/keyrings/elasticsearch-keyring.gpg
+'''
+
+2. Install apt-transport-https Package
+'''bash
+sudo apt-get install apt-transport-https
+'''
+
+3. Save elastic repository in our server
+I'm using elastic 8.x version
+'''bash
+echo "deb [signed-by=/usr/share/keyrings/elasticsearch-keyring.gpg] https://artifacts.elastic.co/packages/8.x/apt stable main" | sudo tee /etc/apt/sources.list.d/elastic-8.x.list
+'''
+
+4. Update and install Elasticsearch Debian Package
+'''bash
+sudo apt-get update && sudo apt-get install elasticsearch
+'''
+after you install Elasticsearch your terminal will show message of elasticsearch password and token, you can save it first and can change the password later.
 
